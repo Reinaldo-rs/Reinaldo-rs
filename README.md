@@ -1,36 +1,27 @@
-# 👋 Olá, eu sou o Reinaldo Soares!
+# Reinaldo Soares
 
-## 👨‍💻 Sobre mim
-- **🚀 Foco atual:** Desenvolvedor Full Stack Júnior atuando com **C#, .NET, Angular, HTML5, CSS3 e SQL Server**
-- **🔍 Background:** Formado em Técnico em Informática (ETEC) e Engenharia Civil (UNISO), graduando em Análise e Desenvolvimento de Sistemas, com experiência profissional em **QA / Qualidade de Software** e sistemas corporativos ERP.
-- **🤖 Produtividade:** Utilizo **Inteligência Artificial** integrada ao fluxo de desenvolvimento para análise, refatoração, depuração e otimização de código.
-- **🎸 Curiosidade:** Além da tecnologia, gosto de tocar violão e cantar no tempo livre.
+**Desenvolvedor .NET Júnior em transição de QA/suporte para desenvolvimento** | C# · ASP.NET Core · Angular · SQL Server
 
----
+Sou técnico em Informática (ETEC), graduado em Engenharia Civil e graduando em Análise e Desenvolvimento de Sistemas (ADS) na UniCesumar, com conclusão prevista para dezembro de 2026. Atuo desde fevereiro de 2025 com QA e suporte técnico na UOTZ, validando funcionalidades, investigando incidentes e consultando dados em sistemas web em produção — experiência que levo para o desenvolvimento em forma de preocupação com qualidade, testes e estabilidade.
 
-## 🛠️ Tecnologias & Stack Principal
-- **Back-end:** C#, .NET, APIs REST, Programação Orientada a Objetos (POO)
-- **Front-end:** Angular, TypeScript, JavaScript, HTML5, CSS3
-- **Banco de Dados:** Microsoft SQL Server, MySQL, Modelagem Relacional
-- **Qualidade & Ferramentas:** QA / Testes Funcionais, Git, GitHub, VS Code, Visual Studio
+Meu foco atual de estudo e construção é a stack **.NET**: APIs REST com C# e ASP.NET Core, Entity Framework Core, SQL Server e front-end em Angular. Também tenho projetos em Node.js/TypeScript e vivência anterior com ERP (Totvs Protheus), infraestrutura e automação de processos.
 
----
+📍 Cesário Lange/SP · Disponível para trabalho **remoto ou híbrido**
+📧 reinaldosaopaulo1@hotmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/reinaldo-rs/)
 
-## 👀 Interesses & Atuação
-- Desenvolvimento de aplicações web escaláveis e arquitetura de APIs RESTful.
-- Qualidade de software, validação de regras de negócio e melhoria contínua de processos.
-- Automação e uso estratégico de Inteligência Artificial no ciclo de engenharia de software.
+## Projetos em destaque
 
----
+- **[ApplicationC--00](https://github.com/Reinaldo-rs/ApplicationC--00)** — API de gerenciamento escolar em C# e ASP.NET Core, organizada em Clean Architecture (API, Application, Domain, Infra.Data e Infra.Ioc). É meu projeto principal na stack .NET, em evolução.
+- **[sms-extraction](https://github.com/Reinaldo-rs/sms-extraction)** — Extração automática de informações de prints de SMS com OCR e regras de interpretação: identifica remetente e data, estrutura as mensagens em banco de dados e renomeia os arquivos de forma padronizada. Node.js, com testes e documentação.
+- **[backlab-01](https://github.com/Reinaldo-rs/backlab-01)** — Primeiro experimento do meu Laboratório de Backends: API moderna em Node.js com Prisma, explorando na prática a construção de endpoints CRUD e boas práticas de backend.
 
-## 📫 Como entrar em contato comigo
-- **LinkedIn:** [linkedin.com/in/reinaldo-rs](https://linkedin.com/in/reinaldo-rs)
-- **Email:** reinaldo.rsoares@hotmail.com
-<!--- 
-- **Portfólio:** [Meu site pessoal](Carregando...)
---->
+## Stack
 
----
+- **Back-end:** C#, ASP.NET Core, APIs REST, Entity Framework Core · Node.js (projetos complementares)
+- **Front-end:** Angular, TypeScript, HTML5, CSS3
+- **Banco de dados:** SQL Server, MySQL, Prisma
+- **Qualidade e ferramentas:** testes funcionais e validação em produção, Git/GitHub, Docker, SQL, Chrome DevTools
 
-✨ **_“A melhor maneira de prever o futuro é criá-lo.”_** – Peter Drucker
+## O que procuro
 
+Uma oportunidade como **desenvolvedor júnior (ou estágio em desenvolvimento)** na stack .NET, onde eu possa contribuir com minha base de QA — olhar de qualidade, registro de bugs com evidência e validação cuidadosa — enquanto evoluo como desenvolvedor full stack.
