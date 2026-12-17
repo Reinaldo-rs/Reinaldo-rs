@@ -12,7 +12,7 @@ Meu foco atual de estudo e construção é a stack **.NET**: APIs REST com C# e 
 ## Projetos em destaque
 
 - **[school-api-dotnet](https://github.com/Reinaldo-rs/school-api-dotnet)** — API de gerenciamento escolar em C# e ASP.NET Core, organizada em Clean Architecture (API, Application, Domain, Infra.Data e Infra.Ioc). É meu projeto principal na stack .NET, em evolução.
-- **[sms-extraction](https://github.com/Reinaldo-rs/sms-extraction)** — Extração automática de informações de prints de SMS com OCR e regras de interpretação: identifica remetente e data, estrutura as mensagens em banco de dados e renomeia os arquivos de forma padronizada. Node.js, com testes e documentação.
+- **[sms-extraction](https://github.com/Reinaldo-rs/sms-extraction)** — MVP em Node.js que extrai remetente, data e mensagens de prints de SMS com OCR em português (Tesseract) e regras de interpretação, salva em SQLite e gera JSON de um print ou em lote com nome padronizado, marcando extrações duvidosas para revisão. 40 testes automatizados, CI e métricas medidas.
 - **[backlab-01](https://github.com/Reinaldo-rs/backlab-01)** — Primeiro experimento do meu Laboratório de Backends: API moderna em Node.js com Prisma, explorando na prática a construção de endpoints CRUD e boas práticas de backend.
 
 ## Stack
